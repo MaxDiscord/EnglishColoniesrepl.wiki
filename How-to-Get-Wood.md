@@ -1,0 +1,2 @@
+# How to Get Wood
+This tutorial is assuming that you already have read the "How to Get Food" tutorial so that you can survive without loosing from starving. You want to go to a forested tile. If you do not know how to do that do "nature map" and the x are all forest tiles. The o is where you are and the u is Plains or Farms. So move other to one of those tiles using "n", "s", "w","e" keys. then do "gather wood" That forest tile automatically becomes Plains and you get 5 wood deposited into your inventory.
